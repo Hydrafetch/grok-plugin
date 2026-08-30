@@ -1,0 +1,18 @@
+{
+  "name": "hydrafetch",
+  "version": "1.0.0",
+  "description": "Turn any URL into clean Markdown and structured data. Scrape, map, search, extract, and resolve a company's brand and logo from its domain, through the hosted Hydrafetch MCP server.",
+  "author": {
+    "name": "Hydrafetch",
+    "url": "https://github.com/Hydrafetch"
+  },
+  "repository": "https://github.com/Hydrafetch/grok-plugin",
+  "homepage": "https://hydrafetch.com",
+  "license": "MIT",
+  "keywords": [
+    "hydrafetch",
+    "hydrafetch scrape",
+    "hydrafetch extract",
+    "hydrafetch brand"
+  ]
+}

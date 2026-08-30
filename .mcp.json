@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hydrafetch": {
+      "type": "http",
+      "url": "https://api.hydrafetch.com/mcp",
+      "note": "Official Hydrafetch hosted MCP server. Uses OAuth: on first connection the agent is prompted to authorize in a browser, with no API key to paste. To use a key instead, send Authorization: Bearer $HYDRAFETCH_API_KEY. Tools: scrape, map, search, extract, brand, logo, styleguide, screenshot, images."
+    }
+  }
+}
