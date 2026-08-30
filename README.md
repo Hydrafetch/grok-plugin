@@ -1,8 +1,8 @@
-# Hydrafetch plugin
+# Hydrafetch plugin for Grok Build
 
 Give an agent the live web. Send a URL, get back clean Markdown or structured data, with the navigation, banners and boilerplate stripped out.
 
-This plugin bundles the hosted [Hydrafetch](https://hydrafetch.com) MCP server with the skills that teach an agent when to use each operation and what it costs.
+This plugin bundles the hosted [Hydrafetch](https://hydrafetch.com) MCP server with the skills that teach an agent which operation answers which question, and what each one costs.
 
 ## Install
 
@@ -10,11 +10,11 @@ This plugin bundles the hosted [Hydrafetch](https://hydrafetch.com) MCP server w
 /plugin install hydrafetch
 ```
 
-On first use the agent connects to the Hydrafetch MCP server and opens a browser to sign you in. There is no API key to paste. New workspaces get free credits without a card.
+On first use the agent connects to the Hydrafetch MCP server and opens a browser to sign you in. There is no API key to paste, and new workspaces get free credits without a card.
 
-To connect with a key instead, set `HYDRAFETCH_API_KEY` and send it as `Authorization: Bearer $HYDRAFETCH_API_KEY` against the same endpoint. That is the path to use in CI, where no browser is available.
+To connect with a key instead, set `HYDRAFETCH_API_KEY` and send it as `Authorization: Bearer $HYDRAFETCH_API_KEY` against the same endpoint. Use that in CI, where no browser is available.
 
-## What it can do
+## Tools
 
 | Tool | For | Cost |
 | --- | --- | --- |
@@ -42,21 +42,20 @@ A page costs the same whatever it took to fetch, and requests that fail are not 
 | `extract-structured-data` | Typed JSON out of pages, by schema |
 | `build-a-dataset` | Many pages at volume, as a table |
 
-The same skills are published at `https://hydrafetch.com/.well-known/agent-skills/index.json`.
+The same skills are published at [hydrafetch.com/.well-known/agent-skills/index.json](https://hydrafetch.com/.well-known/agent-skills/index.json).
 
 ## What this plugin talks to, and with what
 
-It calls exactly one network endpoint, the Hydrafetch MCP server at `https://api.hydrafetch.com/mcp`.
-
-It needs one credential, a Hydrafetch API key, obtained through the OAuth flow at `https://api.hydrafetch.com` or read from `HYDRAFETCH_API_KEY` if you set one. The key is scoped to `web:scrape` and `web:extract`.
-
-It ships no hooks, no lifecycle scripts, no install steps and no binaries. It reads nothing from your filesystem and sends nothing anywhere else.
+- **One endpoint.** The Hydrafetch MCP server at `https://api.hydrafetch.com/mcp`. Nothing else.
+- **One credential.** A Hydrafetch API key, obtained through the OAuth flow at `https://api.hydrafetch.com` or read from `HYDRAFETCH_API_KEY` if you set one. It is scoped to `web:scrape` and `web:extract`.
+- **No hooks, no lifecycle scripts, no install steps, no binaries.** The plugin reads nothing from your filesystem and sends nothing anywhere else.
 
 ## Links
 
-Docs: https://docs.hydrafetch.com
-Dashboard: https://app.hydrafetch.com
-Status: https://status.hydrafetch.com
+- [Documentation](https://docs.hydrafetch.com)
+- [Dashboard](https://app.hydrafetch.com) for signing up and managing API keys
+- [Status](https://status.hydrafetch.com)
+- [hydrafetch.com](https://hydrafetch.com)
 
 ## License
 
