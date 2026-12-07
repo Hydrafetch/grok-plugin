@@ -1,7 +1,7 @@
 {
   "name": "hydrafetch",
-  "version": "1.0.0",
-  "description": "Turn any URL into clean Markdown and structured data. Scrape, map, search, extract, and resolve a company's brand and logo from its domain, through the hosted Hydrafetch MCP server.",
+  "version": "1.1.0",
+  "description": "Turn any URL into clean Markdown and structured data. Scrape, map, crawl, search the web and the news, extract typed JSON, find jobs, companies and investors, watch pages for changes, and resolve a company's brand and logo from its domain, through the hosted Hydrafetch MCP server.",
   "author": {
     "name": "Hydrafetch",
     "url": "https://github.com/Hydrafetch"

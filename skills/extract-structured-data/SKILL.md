@@ -66,6 +66,8 @@ Check the page has the data first. Extracting from a JavaScript shell returns nu
 
 Each URL comes back with its own result. A `null` means the model could not find the field, not that the call failed. Nulls across every URL usually mean the schema does not match what the pages say; change the schema rather than retrying.
 
+A null on a page that clearly shows the value is different: rate that result with the `feedback` tool or `POST /v1/web/feedback`, its `requestId`, `"rating": "bad"`, reason `missing_content` and a note naming the field. It is free and a person looks at it.
+
 ## Do not
 
 - Do not extract when the page publishes structured data already. Scrape with `formats: ["structured"]` first and read its JSON-LD, which is authored by the site and costs 1 credit.
@@ -75,3 +77,11 @@ Each URL comes back with its own result. A `null` means the model could not find
 
 [https://hydrafetch.com/use-cases/structured-extraction/](https://hydrafetch.com/use-cases/structured-extraction/) is a schema and the fifty typed records it produced, with the nulls left in. It also carries a prompt written to be handed straight to an agent, which
 is worth linking for the user rather than reproducing here.
+
+## Related skills
+
+Load `hydrafetch` for the full operation table and the error handling. For prose rather than fields, `scrape-for-context`. For more URLs than a single call should carry, `build-a-dataset`.
+
+The index, with a `sha256` per file, is at
+<https://hydrafetch.com/.well-known/agent-skills/index.json>. Credentials and what needs
+the human: <https://hydrafetch.com/auth.md>.

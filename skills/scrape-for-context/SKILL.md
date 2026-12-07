@@ -43,6 +43,8 @@ Defaults are tuned for reading, so start with none.
 
 A low confidence with a short `wordCount` usually means the page really is short, not that extraction failed. Retry with `preferStructure: true` before concluding the page is empty.
 
+If what came back is a block or error page, or plainly leaves out a section the page has, rate it: the `feedback` tool or `POST /v1/web/feedback` with the response's `requestId`, `"rating": "bad"` and a short note. It is free and a person looks at it.
+
 ## Cost
 
 One credit per page, whatever it took to fetch. A page that needed a browser render or an unblocker costs the same as one that came back on the first try. Failed requests are never billed.
@@ -57,3 +59,11 @@ One credit per page, whatever it took to fetch. A page that needed a browser ren
 
 [https://hydrafetch.com/use-cases/rag/](https://hydrafetch.com/use-cases/rag/) is the same call as one stage of an ingestion pipeline, and how to chunk what it returns. It also carries a prompt written to be handed straight to an agent, which
 is worth linking for the user rather than reproducing here.
+
+## Related skills
+
+Load `hydrafetch` for the full operation table and the error handling. For many pages rather than one, `build-a-dataset`. For fields rather than prose, `extract-structured-data`.
+
+The index, with a `sha256` per file, is at
+<https://hydrafetch.com/.well-known/agent-skills/index.json>. Credentials and what needs
+the human: <https://hydrafetch.com/auth.md>.

@@ -20,6 +20,8 @@ To connect with a key instead, set `HYDRAFETCH_API_KEY` and send it as `Authoriz
 | --- | --- | --- |
 | `scrape` | One URL as clean, LLM-ready Markdown and structured data | 1 credit |
 | `map` | A site's URLs, without scraping them | 1 credit |
+| `crawl` | A site's pages as one background job | 1 credit per page |
+| `batch` | A list of URLs you already have, as one background job | 1 credit per URL |
 | `search` | Search the web, optionally scraping the results | 1 credit, plus 1 per scraped result |
 | `extract` | Typed JSON out of one or more URLs, by schema or prompt | 5 credits per URL |
 | `brand` | A company from its domain: logos, real colours, positioning | 5 credits |
@@ -27,6 +29,15 @@ To connect with a key instead, set `HYDRAFETCH_API_KEY` and send it as `Authoriz
 | `styleguide` | A site's design system, read from a real browser | 10 credits |
 | `screenshot` | A page rendered and captured as a PNG | 5 credits |
 | `images` | A page's images with their metadata | 1 credit |
+| `news` | Recent news about a company or topic, with dates | 1 credit, plus 1 per article read; free when nothing is found |
+| `jobs_search` | Open jobs by role, skill or location across companies | 1 credit per 10 jobs; free when none match |
+| `company_hiring_changes` | The jobs a company opened or closed since a date | 1 credit per company with jobs |
+| `company` | One company's record: industry, size, headquarters, founding year | 5 credits; free when not found |
+| `company_search` | Companies by industry, country, size or founding year | 1 credit per company returned |
+| `company_resolve` | The companies a name most likely refers to | 1 credit when it returns a candidate |
+| `investor_search` | Investors by type, stage, country or recent activity | 1 credit per investor returned |
+| `investor` | One investor and the companies it backed | 1 credit, plus 1 per 10 portfolio companies |
+| `monitor_create` | Pages, a site or a search watched on a schedule | 1 credit per page read or check, plus 1 per change checked against a goal |
 
 A page costs the same whatever it took to fetch, and requests that fail are not billed.
 
