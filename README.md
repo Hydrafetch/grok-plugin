@@ -63,7 +63,7 @@ The same skills are published at [hydrafetch.com/.well-known/agent-skills/index.
 
 ## Links
 
-- [Documentation](https://docs.hydrafetch.com)
+- [Documentation](https://hydrafetch.com/docs)
 - [Dashboard](https://app.hydrafetch.com) for signing up and managing API keys
 - [Status](https://status.hydrafetch.com)
 - [hydrafetch.com](https://hydrafetch.com)
